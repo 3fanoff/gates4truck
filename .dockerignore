@@ -1,0 +1,10 @@
+*.md
+*.iml
+**/dist
+**/node_modules
+**/*.log
+/.idea
+/.vscode
+/.git
+.gitignore
+.env
